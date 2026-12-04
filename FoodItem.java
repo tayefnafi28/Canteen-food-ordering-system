@@ -16,7 +16,6 @@ public abstract class FoodItem {
         this.price = price;
         this.emoji = emoji;
     }
-
     public int getId()        { return id; }
     public String getName()   { return name; }
     public double getPrice()  { return price; }
@@ -24,7 +23,6 @@ public abstract class FoodItem {
 
     public abstract String getCategory();
 
-    /** Short label shown beside the item name, e.g. "🌱 Veg" or "500 ml". */
     public abstract String getBadge();
 
     public String getDescription() {
